@@ -34,10 +34,6 @@ Based on the analysis, three significant customer segments were identified :
 * **Commute Distance:** Customers who reported a short **Commute Distance (0-1 Miles)** showed a  higher purchasing tendency.
 * **Car Ownership:** People with **0 Car** in the household were significantly more likely to purchase a bike.
 
-##  Visual (Dashboard)
-
-![Customer Analysis Dashboard Summary](Dashboard.png)
----
 
 ##  How to Access the Analysis Dashboard
 
